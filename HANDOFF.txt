@@ -1,0 +1,63 @@
+================================================================
+HANDOFF.txt  -  groups
+Written by: Claude (nightly push) - token-limit handoff protocol
+Date: 2026-11-27
+Reason: Another AI can continue this work from this file alone.
+================================================================
+
+0. READ FIRST
+----------------------------------------------------------------
+Master handoff (operating rules, defaults, index of all repos):
+  github.com/gershonconsulting/memory -> HANDOFF.txt
+Olivier Attia (founder / CTO) is non-technical: never hand him commands
+or scripts. Reply with GREEN CHECK (done + link) or RED CROSS (+ exactly
+3 options he can action). Ariel = code/repo, Charles = admin panels.
+
+1. WHAT THIS REPO IS
+----------------------------------------------------------------
+Name        : groups (LinkedIn Group Intelligence, per master index)
+Live URL    : none known
+Status      : EMPTY REPOSITORY. No commits, no code, no README as of
+              2026-11-27 (created 2026-05-19).
+
+2. STACK AND DEPLOY ROUTE
+----------------------------------------------------------------
+Stack / hosting / deploy: none defined (nothing built).
+Default branch: main (created by this file).
+Secrets: none. Values always live in 1Password, never in the repo.
+
+3. DONE  [DONE]
+----------------------------------------------------------------
+- Repo exists; this HANDOFF.txt added.
+
+4. PENDING  [TODO]
+----------------------------------------------------------------
+- Decide whether the project is still wanted (not touched since May).
+
+5. MISSING / NOT BUILT
+----------------------------------------------------------------
+- Everything: spec, code, deploy workflow.
+
+6. KNOWN BUGS
+----------------------------------------------------------------
+- None (no code).
+
+7. NEXT ACTION - START HERE
+----------------------------------------------------------------
+  -> Ask Olivier whether LinkedIn Group Intelligence is still wanted.
+     If not, archive the repo. If yes, write a spec first (see the
+     similar spec-first approach in the 'campaign' repo).
+
+8. GOTCHAS
+----------------------------------------------------------------
+- Related tooling already exists elsewhere (radar, pulse, linalysis);
+  check overlap before building.
+
+9. CONTACT
+----------------------------------------------------------------
+Olivier Attia - oattia@gmail.com | report@gershonconsulting.com
+
+Last updated 2026-11-27 by nightly push
+================================================================
+END OF HANDOFF
+================================================================
